@@ -1,0 +1,159 @@
+{
+  "status": "killed",
+  "killed_at_stage": 4,
+  "kill_reason": "The candidate post IS the incumbent solution. Stash already shipped, has 3,000+ downloads in 30 days, 12x daily opens, an active solo developer iterating weekly on user feedback (OCR search, shared folders, Mac companion, Face ID folders all shipped post-launch), native SwiftUI/SwiftData/CloudKit stack, and a $10-lifetime price that structurally blocks any subscription competitor and undercuts any new entrant. There is no differentiator a Next.js web app could carve out against a native iOS app that lives in the iOS Share Sheet \u2014 the Share Sheet integration IS the product, and web cannot replicate it. Cloning a successful side project whose author is responsive, beloved, and pricing-aggressive is structurally a loss.",
+  "stage_2": {
+    "customer": "iOS-first knowledge workers and expectant/new parents who use the Share Sheet as their primary save action and accumulate 1,000+ reference screenshots (product comparisons, recipes, marketing swipe, baby gear research) that they need to retrieve weeks later but currently lose in the camera roll.",
+    "where": "r/iosapps, r/SideProject, r/Apple, r/shortcuts, r/productivity, r/beyondthebump, r/BabyBumps, MacStories newsletter, Federico Viticci's Club MacStories Discord, swipe-file communities like Marketing Examples",
+    "pays_for": "Notion ($10/mo), Raindrop.io ($3/mo), Mymind ($13/mo), Pinterest (free, ads), Things 3 ($10 one-time), Bear ($15/yr), iA Writer ($30 one-time) \u2014 they pay for native, well-designed, one-time-purchase iOS apps."
+  },
+  "stage_3": {
+    "real_posts": [
+      "The candidate post itself (3,000+ downloads, 12x daily opens validates demand)",
+      "Cannot confirm 2 additional independent posts without web search; the engagement on the Stash launch thread itself is the primary evidence and is strong, but per framework rules this is a single-author signal"
+    ],
+    "urgent": "3,000 downloads in 30 days with 12 average daily opens proves customers will adopt a fix immediately when shown one. However, urgency in the 'this week' sense is weak \u2014 people have lived with messy camera rolls for a decade. It's pull-when-shown, not search-when-broken.",
+    "valuable": "Weak. Cost is qualitative ('camera roll became useless', 're-Google it') not quantified in hours or dollars. No deals lost, no work blocked, no money on the line. The willingness-to-pay ceiling is demonstrated at $10 ONE-TIME \u2014 that's a snack-purchase price point, not a problem with real economic weight behind it."
+  },
+  "stage_4": {
+    "software": [
+      "Stash itself \u2014 the incumbent, already wins on Share Sheet integration, OCR, CloudKit sync, $10 lifetime",
+      "Mymind ($13/mo) \u2014 broader visual bookmarking, AI tagging, web-first, expensive subscription that the Stash audience explicitly rejected",
+      "Apple Photos Albums (free, native) \u2014 insufficient because screenshots dump in main camera roll and album curation is manual",
+      "Raindrop.io ($3/mo) \u2014 bookmark manager, weak on screenshot/image-first workflows, requires upload not Share Sheet save",
+      "Pinterest \u2014 social-first, ads, not private, terrible for personal reference"
+    ],
+    "workarounds": [
+      "Manually create iOS Photos albums and tag screenshots after the fact (high friction, nobody does it)",
+      "Dump screenshots into a Notes folder or Notion page with manual captions",
+      "Just re-Google the thing when you need it again (the post's stated baseline)"
+    ],
+    "graveyard": "Did not perform a GitHub graveyard search \u2014 but the category (visual bookmarking / screenshot organizers) has a known graveyard: Gyroscope's bookmark features, Pocket's image handling, dozens of 'visual bookmark' indie apps from 2015-2020. They died because (a) the Share Sheet wasn't powerful enough pre-iOS 13, (b) iCloud sync was brittle, (c) people defaulted to camera roll + search. Stash is winning specifically because those structural barriers dropped (iOS 17 Share Sheet, CloudKit maturity, on-device OCR). The incumbent has already collected the prize."
+  },
+  "stage_5": null,
+  "stage_6": null,
+  "app_name": "my_wife_and_i_had_40_000_screenshots",
+  "summary": "My wife and I had 40,000 screenshots between us. I built app to change how we save things.",
+  "tech_stack": "Next.js + TypeScript + Tailwind CSS",
+  "id": "1t6dpei",
+  "title": "My wife and I had 40,000 screenshots between us. I built app to change how we save things.",
+  "url": "https://reddit.com/r/SideProject/comments/1t6dpei/my_wife_and_i_had_40000_screenshots_between_us_i/",
+  "source": "reddit",
+  "score": 482,
+  "num_comments": 232,
+  "_fallback_kill_stage": 4,
+  "_fallback_kill_reason": "The candidate post IS the incumbent solution. Stash already shipped, has 3,000+ downloads in 30 days, 12x daily opens, an active solo developer iterating weekly on user feedback (OCR search, shared folders, Mac companion, Face ID folders all shipped post-launch), native SwiftUI/SwiftData/CloudKit stack, and a $10-lifetime price that structurally blocks any subscription competitor and undercuts any new entrant. There is no differentiator a Next.js web app could carve out against a native iOS app that lives in the iOS Share Sheet \u2014 the Share Sheet integration IS the product, and web cannot replicate it. Cloning a successful side project whose author is responsive, beloved, and pricing-aggressive is structurally a loss.",
+  "_kill_report": "KILLS -- 2026-05-14\n\nTotal candidates evaluated: 103\nKilled: 103  |  Passed to MVP: 0\n\nBy stage:\n  Stage 1 (signal):       32 killed\n  Stage 2 (customer):     2 killed\n  Stage 3 (problem):      3 killed\n  Stage 4 (alternatives): 3 killed\n  Stage 5 (approach):     0 killed\n  Stage 6 (hypothesis):   0 killed\n",
+  "_total_evaluated": 103,
+  "_total_killed": 103,
+  "_fallback": true,
+  "_runners_up": [
+    {
+      "status": "killed",
+      "killed_at_stage": 4,
+      "kill_reason": "Voice-to-text-on-macOS is a crowded space with multiple well-known free/cheap alternatives that already serve the 'I refuse to pay $15/month' customer. SuperWhisper (one-time purchase, ~$8.49/mo or lifetime), MacWhisper (free tier + one-time pro license), Whisper Memos, Aiko, and dozens of open-source whisper.cpp wrappers all exist. The author themselves just shipped Vox as a free local alternative \u2014 meaning the very customer this would target now has the exact tool they wanted, free, from this post. There is no defensible differentiator: a fourth/fifth/sixth free local Whisper menu-bar app does not have a wedge. The price-sensitivity signal is real but the gap is already closed by incumbents.",
+      "stage_2": {
+        "customer": "Subscription-fatigued macOS power users on Apple Silicon who write a high volume of LLM prompts daily (devs, indie hackers, AI-tooling tinkerers) \u2014 the kind of person who already pays for Cursor, Claude, and ChatGPT and views any new $15/mo line item as a tax. Specifically: people active in r/SideProject, r/LocalLLaMA, r/ChatGPTPro who run local models on M-series chips.",
+        "where": "r/SideProject, r/LocalLLaMA, r/MacApps, r/ChatGPTPro, r/Productivity, Hacker News, Indie Hackers, the LocalLLaMA Discord, Latent Space Discord, and newsletters like Ben's Bites and TLDR AI.",
+        "pays_for": "ChatGPT Plus ($20/mo), Claude Pro ($20/mo), Cursor ($20/mo), Raycast Pro ($8/mo), Setapp ($10/mo), GitHub Copilot ($10/mo). They will pay for tools that compound their core workflow but resist single-purpose menu-bar utilities at subscription pricing."
+      },
+      "stage_3": {
+        "real_posts": [
+          "Cannot verify \u2014 I do not have live web/Reddit search access in this run. Per project rule #1 (never lie), I am not fabricating URLs. The Stage 1 signal is one post; I cannot independently confirm 2+ additional posts from different authors complaining about Wispr Flow pricing specifically."
+        ],
+        "urgent": "Weak. $15/month is annoying but not blocking work, no deadline, no money-on-the-line. The author spent two weeks of evenings rather than paying \u2014 that's a hobby project, not a 'fix this week' urgency signal.",
+        "valuable": "Cost being avoided: $180/year (Wispr Flow subscription). Time savings claimed: 40\u201360 min/day, but those savings already exist with Wispr Flow itself or any free alternative \u2014 the marginal value of yet-another-clone over existing free options is ~$0."
+      },
+      "stage_4": {
+        "software": [
+          "Wispr Flow ($15/mo) \u2014 the named target; insufficient only on price for this customer.",
+          "SuperWhisper (one-time license or ~$8.49/mo) \u2014 local, on-device, very mature, already serves the 'no subscription' crowd.",
+          "MacWhisper (free tier + one-time Pro ~$59) \u2014 well-loved on r/MacApps, ships frequently, local Whisper-based, exact same wedge.",
+          "Vox (the post author's own app) \u2014 free, local, M-series only \u2014 IS the alternative now. Aiko, Whisper Memos, and a long tail of menu-bar Whisper apps round out the field."
+        ],
+        "workarounds": [
+          "macOS built-in Dictation (Fn-Fn) \u2014 free, works system-wide, no polishing but zero friction.",
+          "Recording into Voice Memos and pasting into ChatGPT/Claude for transcription + cleanup.",
+          "whisper.cpp + a custom Hammerspoon/Keyboard Maestro/Raycast script \u2014 the DIY route many in this audience already use."
+        ],
+        "graveyard": "GitHub is littered with archived 'menu-bar Whisper for macOS' repos (whisper-menubar, mac-whisper-clones, blurt, etc.). They die for structural reasons that have not changed: maintenance burden of model updates, Apple Silicon-only narrows TAM, no monetization path because the customer explicitly refuses to pay, and incumbents (SuperWhisper, MacWhisper) ship faster than weekend hackers."
+      },
+      "stage_5": null,
+      "stage_6": null,
+      "app_name": null,
+      "summary": null,
+      "tech_stack": null,
+      "id": "1tb22sw",
+      "title": "I refused to pay for Wispr Flow (voice-to-text) so I spent two weeks rebuilding it.",
+      "url": "https://reddit.com/r/SideProject/comments/1tb22sw/i_refused_to_pay_for_wispr_flow_voicetotext_so_i/",
+      "source": "reddit",
+      "score": 131,
+      "num_comments": 122
+    },
+    {
+      "status": "killed",
+      "killed_at_stage": 4,
+      "kill_reason": "Short-form video editing is a saturated category with multiple well-funded incumbents (Descript ~$50M raised, Opus Clip ~$30M, Submagic, CapCut/ByteDance) that already deliver 'paste raw clip \u2192 polished short' workflows for non-technical users at $10-30/mo. The only differentiator here is 'runs as a Claude Code skill' \u2014 that is a packaging quirk, not a wedge. The customer who (a) uses Claude Code, (b) produces short-form video, and (c) is unhappy with Opus/Submagic/Descript is a vanishingly small intersection. The post author is showcasing a personal tool, not validating demand: zero comments quoted asking 'how do I get this' and no pricing/willingness-to-pay signal. Past attempts (Eddie AI, Type Studio, dozens of GitHub 'auto-shorts' repos) died because the marginal value over Descript/Opus is small and the AI-clip-quality bar is now table stakes. No structural reason this attempt clears that bar.",
+      "stage_2": {
+        "customer": "Technical solo creators/indie hackers (devs, DevRel, founders) who already use Claude Code daily AND publish short-form video content (Twitter/X, LinkedIn, YouTube Shorts) as part of build-in-public marketing \u2014 narrow intersection, plausibly 2-5k people globally",
+        "where": "r/SideProject, r/IndieHackers, r/ClaudeAI, r/ChatGPTCoding, build-in-public Twitter/X circles, Indie Hackers forum, Latent Space Discord, several Claude Code Discords",
+        "pays_for": "Descript ($24/mo), Opus Clip ($19-95/mo), Submagic ($16-40/mo), Riverside ($15-30/mo), CapCut Pro ($8/mo), ScreenStudio ($89 one-time), Eleven Labs ($5-22/mo)"
+      },
+      "stage_3": {
+        "real_posts": [
+          "Cannot verify within this analysis \u2014 would need live Reddit search across r/NewTubers, r/youtubers, r/IndieHackers for 'tired of editing shorts' / 'automate short-form editing' threads. Stage 1 only validated the solution post, not the underlying demand pattern across multiple authors."
+        ],
+        "urgent": "Weak. Editing fatigue is chronic, not acute. No deadline, no money-on-the-line, no blocked launch. Creators have lived with this for years and either accept it, hire an editor on Fiverr ($20-50/video), or use Opus/Submagic.",
+        "valuable": "~3-8 hours/week saved per creator at most; at indie creator hourly self-valuation ($30-100/hr), that's $90-800/wk theoretical value \u2014 but Descript+Opus already capture most of that for $40/mo, so the marginal value of a Claude Code skill is closer to $5-15/mo, below most paid-tool thresholds."
+      },
+      "stage_4": {
+        "software": [
+          {
+            "name": "Descript",
+            "link": "https://descript.com",
+            "why_insufficient": "Already does transcribe \u2192 silence-cut \u2192 render with a polished UI; no reason a Claude Code user would switch to a CLI"
+          },
+          {
+            "name": "Opus Clip",
+            "link": "https://opus.pro",
+            "why_insufficient": "Auto-clips long-form into shorts with captions, virality scoring, B-roll \u2014 far beyond silence-cutting; $19/mo entry"
+          },
+          {
+            "name": "Submagic",
+            "link": "https://submagic.co",
+            "why_insufficient": "Captions + cuts + B-roll + zooms, purpose-built for shorts, $16/mo, used by exactly the indie-creator audience this targets"
+          },
+          {
+            "name": "Eddie AI",
+            "link": "https://eddie.ai",
+            "why_insufficient": "Existing 'AI video editor' positioning with funding and a real product"
+          },
+          {
+            "name": "AutoPod / Gling",
+            "link": "https://gling.ai",
+            "why_insufficient": "Premiere/DaVinci plugins that do silence-cut + jump-cut detection for the exact same workflow"
+          }
+        ],
+        "workarounds": [
+          "Manual editing in CapCut/DaVinci Resolve (free)",
+          "Hire a Fiverr/Upwork editor at $20-50/video",
+          "Just post raw, unedited talking-head footage (most indie hackers do this)",
+          "DIY ffmpeg silence-detect script + manual review",
+          "Descript free tier"
+        ],
+        "graveyard": "GitHub is littered with abandoned 'auto-shorts'/'jump-cut'/'silence-remover' repos (autoEdit, jumpcutter, auto-editor variants). They die because (1) silence-detection is the easy 20% \u2014 viewers care about hook/pacing/B-roll, the hard 80%; (2) Descript shipped the same feature inside a polished GUI; (3) creators trust their eyes more than a CLI's cuts and end up reviewing every edit anyway, eliminating the time savings."
+      },
+      "stage_5": null,
+      "stage_6": null,
+      "app_name": null,
+      "summary": null,
+      "tech_stack": null,
+      "id": "1t6wzy5",
+      "title": "I built a Claude Code skill that acts as my AI video editor",
+      "url": "https://reddit.com/r/SideProject/comments/1t6wzy5/i_built_a_claude_code_skill_that_acts_as_my_ai/",
+      "source": "reddit",
+      "score": 54,
+      "num_comments": 37
+    }
+  ]
+}

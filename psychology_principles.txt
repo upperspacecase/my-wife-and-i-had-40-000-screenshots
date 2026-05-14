@@ -1,0 +1,11 @@
+PRINCIPLE 1: Storytelling Effect
+  Why it fits: The "40,000 screenshots between us" narrative makes the target persona — who has 1,000+ of their own — instantly recognize themselves and feel the pain in one sentence, which is the only job a landing-page hero has to do to earn a waitlist email.
+  How to apply: Make the literal founder story the H1 ("My wife and I had 40,000 screenshots between us."), with a sub-headline naming the specific lost-reference categories (recipes, crib research, product comparisons, swipe files) — do not lead with feature claims or generic "AI-powered organization" copy.
+
+PRINCIPLE 2: Curiosity Gap
+  Why it fits: "I built an app to change how we save things" is conversion-powerful precisely because it withholds the mechanism — the visitor cannot resolve "how is this different from Photos / Notes / Pinterest?" without engaging further, and the waitlist becomes the cheapest way to close the loop.
+  How to apply: Above the fold, show only the problem in vivid detail and one teaser of the outcome (e.g., a single Share Sheet screenshot or the line "Now: 0 lost.") — gate the actual saving + retrieval mechanism behind the email signup rather than explaining it in marketing copy.
+
+PRINCIPLE 3: Loss Aversion
+  Why it fits: This audience is already losing reference material every week but the loss is invisible because it's distributed across the camera roll; making the ongoing loss concrete converts passive scrollers (who don't think they have a problem) into signups far better than gain-framed promises.
+  How to apply: Place a self-quantification beat directly above the CTA ("Open Photos. Search 'crib.' Count how many you can actually find.") and frame the button copy as preventing loss — "Stop losing what you save" — not gaining a feature like "Get early access."

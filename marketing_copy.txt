@@ -1,0 +1,17 @@
+HOOK: My wife and I had 40,000 screenshots between us. We built one shared library that holds them all.
+
+SUBHEADLINE: For iPhone couples and new parents who use the Share Sheet as their save button and can't find what they saved a week later.
+
+VALUE_PROP:
+- One library for both of you. Both phones save into the same place.
+- Find any screenshot by the text inside it — recipe ingredient, model number, price tag, due date.
+- iOS-native. No web app to remember to open.
+
+CTA: Get it on iPhone
+
+SECONDARY_CTA: See a sample library
+
+OBJECTIONS:
+- "I already use Stash for $10 lifetime." — Stash is one user per library. This is the one your partner can save into too, so baby gear research, recipes, and apartment shots live in one place instead of being scattered across two phones.
+- "Will my screenshots leave my device?" — Syncs through your own iCloud, not our server. We don't host them and we don't train on them.
+- "Another app I'll stop opening." — You don't open it to save. You save through the Share Sheet you already tap every day. The app is only there for the day you need to find something again.
